@@ -233,7 +233,7 @@
             "open_issues": 0,
             "owner": "HannahKirk",
             "repo": "prism-alignment",
-            "stars": 100,
+            "stars": 101,
             "topics": [
               "alignment",
               "dataset",
@@ -852,7 +852,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T05:29:56.675Z",
+    "last_updated": "2026-12-02T12:50:49.642Z",
     "original_repository_info": {
       "archived": false,
       "description": "Resources for cultural NLP research",
